@@ -197,10 +197,10 @@ Repository commits include all authors on the default branch. Grouped projects s
 <!-- OVERVIEW:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/overview-mobile-dark.svg?v=2fd1b4c1bc6e" />
-    <source media="(max-width: 600px)" srcset="./metrics/overview-mobile.svg?v=a3c719f7ecbd" />
-    <source media="(prefers-color-scheme: dark)" srcset="./metrics/overview-dark.svg?v=79783d5b2fd9" />
-    <img alt="Contribution Activity Console" src="./metrics/overview.svg?v=ba50dd18d4b9" width="880" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/overview-mobile-dark.svg?v=87e7f905ea1b" />
+    <source media="(max-width: 600px)" srcset="./metrics/overview-mobile.svg?v=5cbdf2b09554" />
+    <source media="(prefers-color-scheme: dark)" srcset="./metrics/overview-dark.svg?v=0507e46b375c" />
+    <img alt="Contribution Activity Console" src="./metrics/overview.svg?v=367f8ba2eede" width="880" />
   </picture>
 </p>
 <!-- OVERVIEW:END -->
