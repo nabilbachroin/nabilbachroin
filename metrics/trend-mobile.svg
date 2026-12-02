@@ -41,14 +41,14 @@
 <text x="244" y="268" font-size="10" font-weight="600" fill="#424a53" text-anchor="middle" textLength="24.4" lengthAdjust="spacingAndGlyphs">2025</text>
 <text x="244" y="282" font-size="9" font-weight="400" fill="#656d76" text-anchor="middle" textLength="43.92" lengthAdjust="spacingAndGlyphs">14 repos</text>
 <rect x="288.80" y="100.00" width="38.40" height="150" rx="4" fill="#eaeef2"/>
-<rect x="288.80" y="100.00" width="38.40" height="10.03" fill="#555555"/>
-<rect x="288.80" y="110.03" width="38.40" height="51.52" fill="#3572A5"/>
-<rect x="288.80" y="161.55" width="38.40" height="16.73" fill="#e34c26"/>
-<rect x="288.80" y="178.28" width="38.40" height="24.13" fill="#f1e05a"/>
-<rect x="288.80" y="202.40" width="38.40" height="14.44" fill="#3178c6"/>
-<rect x="288.80" y="216.85" width="38.40" height="33.15" fill="#8294a8"/>
+<rect x="288.80" y="100.00" width="38.40" height="9.40" fill="#555555"/>
+<rect x="288.80" y="109.40" width="38.40" height="48.30" fill="#3572A5"/>
+<rect x="288.80" y="157.70" width="38.40" height="16.78" fill="#e34c26"/>
+<rect x="288.80" y="174.48" width="38.40" height="28.99" fill="#f1e05a"/>
+<rect x="288.80" y="203.48" width="38.40" height="13.54" fill="#3178c6"/>
+<rect x="288.80" y="217.02" width="38.40" height="32.98" fill="#8294a8"/>
 <text x="308" y="268" font-size="10" font-weight="600" fill="#424a53" text-anchor="middle" textLength="24.4" lengthAdjust="spacingAndGlyphs">2026</text>
-<text x="308" y="282" font-size="9" font-weight="400" fill="#656d76" text-anchor="middle" textLength="43.92" lengthAdjust="spacingAndGlyphs">15 repos</text>
+<text x="308" y="282" font-size="9" font-weight="400" fill="#656d76" text-anchor="middle" textLength="43.92" lengthAdjust="spacingAndGlyphs">16 repos</text>
 <rect x="20.00" y="296.50" width="9" height="9" rx="2" fill="#555555"/>
 <text x="35" y="304" font-size="9" font-weight="400" fill="#424a53" text-anchor="start" textLength="5.49" lengthAdjust="spacingAndGlyphs">C</text>
 <rect x="56.49" y="296.50" width="9" height="9" rx="2" fill="#DA5B0B"/>
