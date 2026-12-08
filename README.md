@@ -113,10 +113,10 @@ Professional work is described by technology. Personal projects and family websi
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/projects-web-mobile-dark.svg?v=944d58b23b1d" />
-    <source media="(max-width: 600px)" srcset="./metrics/projects-web-mobile.svg?v=f7076ee3621d" />
-    <source media="(prefers-color-scheme: dark)" srcset="./metrics/projects-web-dark.svg?v=7bfb6ace8156" />
-    <img alt="Web &amp; Automation" src="./metrics/projects-web.svg?v=6232776be989" width="880" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/projects-web-mobile-dark.svg?v=9e141f302efb" />
+    <source media="(max-width: 600px)" srcset="./metrics/projects-web-mobile.svg?v=9689a2801ab1" />
+    <source media="(prefers-color-scheme: dark)" srcset="./metrics/projects-web-dark.svg?v=6708dac62d77" />
+    <img alt="Web &amp; Automation" src="./metrics/projects-web.svg?v=eb9f6a44d9d8" width="880" />
   </picture>
 </p>
 
@@ -152,10 +152,10 @@ Repository commits include all authors on the default branch. Grouped projects s
 <!-- LANGUAGES:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/languages-mobile-dark.svg?v=fb5b86adc987" />
-    <source media="(max-width: 600px)" srcset="./metrics/languages-mobile.svg?v=3205c4340875" />
-    <source media="(prefers-color-scheme: dark)" srcset="./metrics/languages-dark.svg?v=12e09db043a2" />
-    <img alt="Repository language mix" src="./metrics/languages.svg?v=a91901cc8177" width="880" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/languages-mobile-dark.svg?v=d8db207a2de8" />
+    <source media="(max-width: 600px)" srcset="./metrics/languages-mobile.svg?v=5879167ceaeb" />
+    <source media="(prefers-color-scheme: dark)" srcset="./metrics/languages-dark.svg?v=6cfa4791381c" />
+    <img alt="Repository language mix" src="./metrics/languages.svg?v=88179bacdb31" width="880" />
   </picture>
 </p>
 <!-- LANGUAGES:END -->
@@ -163,10 +163,10 @@ Repository commits include all authors on the default branch. Grouped projects s
 <!-- TREND:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/trend-mobile-dark.svg?v=9aa2a0497112" />
-    <source media="(max-width: 600px)" srcset="./metrics/trend-mobile.svg?v=44f714197e29" />
-    <source media="(prefers-color-scheme: dark)" srcset="./metrics/trend-dark.svg?v=f7e40c541857" />
-    <img alt="Repository language composition by year" src="./metrics/trend.svg?v=a5ea1cda94c1" width="880" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/trend-mobile-dark.svg?v=f17fa834322d" />
+    <source media="(max-width: 600px)" srcset="./metrics/trend-mobile.svg?v=8b14b72f5b48" />
+    <source media="(prefers-color-scheme: dark)" srcset="./metrics/trend-dark.svg?v=81edae8609e1" />
+    <img alt="Repository language composition by year" src="./metrics/trend.svg?v=403e7b00862d" width="880" />
   </picture>
 </p>
 <!-- TREND:END -->
@@ -174,10 +174,10 @@ Repository commits include all authors on the default branch. Grouped projects s
 <!-- HABITS:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/habits-mobile-dark.svg?v=79710ff0789e" />
-    <source media="(max-width: 600px)" srcset="./metrics/habits-mobile.svg?v=5cc62e0e5e8d" />
-    <source media="(prefers-color-scheme: dark)" srcset="./metrics/habits-dark.svg?v=a8f610bdb925" />
-    <img alt="Authored commit rhythm by hour and weekday" src="./metrics/habits.svg?v=192c84525a51" width="880" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/habits-mobile-dark.svg?v=522d89f4ae20" />
+    <source media="(max-width: 600px)" srcset="./metrics/habits-mobile.svg?v=645256ca6a9e" />
+    <source media="(prefers-color-scheme: dark)" srcset="./metrics/habits-dark.svg?v=f61858d4cd3b" />
+    <img alt="Authored commit rhythm by hour and weekday" src="./metrics/habits.svg?v=9085aaf0c537" width="880" />
   </picture>
 </p>
 <!-- HABITS:END -->
@@ -197,10 +197,10 @@ Repository commits include all authors on the default branch. Grouped projects s
 <!-- OVERVIEW:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/overview-mobile-dark.svg?v=db26830c7f6b" />
-    <source media="(max-width: 600px)" srcset="./metrics/overview-mobile.svg?v=d4d0159f2b60" />
-    <source media="(prefers-color-scheme: dark)" srcset="./metrics/overview-dark.svg?v=7fdb8ef22e30" />
-    <img alt="Contribution Activity Console" src="./metrics/overview.svg?v=f3835407c8ce" width="880" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/overview-mobile-dark.svg?v=fd99d8bfe8af" />
+    <source media="(max-width: 600px)" srcset="./metrics/overview-mobile.svg?v=b960894a110a" />
+    <source media="(prefers-color-scheme: dark)" srcset="./metrics/overview-dark.svg?v=5460a1ba5f42" />
+    <img alt="Contribution Activity Console" src="./metrics/overview.svg?v=40dae1eab243" width="880" />
   </picture>
 </p>
 <!-- OVERVIEW:END -->
