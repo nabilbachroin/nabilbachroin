@@ -26,13 +26,13 @@
 <g clip-path="url(#composition)">
 <rect class="composition-segment" x="20.000000" y="110" width="241.025876" height="18" fill="#20bcd4"><title>C: 28.7%</title></rect>
 <rect class="composition-segment" x="261.025876" y="110" width="135.852195" height="18" fill="#edbb38"><title>Python: 16.2%</title></rect>
-<rect class="composition-segment" x="396.878071" y="110" width="116.018182" height="18" fill="#b3ce45"><title>JavaScript: 13.8%</title></rect>
-<rect class="composition-segment" x="512.896253" y="110" width="107.610076" height="18" fill="#f48b43"><title>Jupyter Notebook: 12.8%</title></rect>
-<rect class="composition-segment" x="620.506330" y="110" width="75.675483" height="18" fill="#ed6565"><title>HTML: 9.0%</title></rect>
-<rect class="composition-segment" x="696.181813" y="110" width="45.395793" height="18" fill="#438cf0"><title>TypeScript: 5.4%</title></rect>
-<rect class="composition-segment" x="741.577607" y="110" width="39.485587" height="18" fill="#f16ca6"><title>C++: 4.7%</title></rect>
-<rect class="composition-segment" x="781.063194" y="110" width="19.077418" height="18" fill="#012456"><title>PowerShell: 2.3%</title></rect>
-<rect class="composition-segment" x="800.140612" y="110" width="59.859388" height="18" fill="#8795a8"><title>Other: 7.1%</title></rect>
+<rect class="composition-segment" x="396.878071" y="110" width="116.011897" height="18" fill="#b3ce45"><title>JavaScript: 13.8%</title></rect>
+<rect class="composition-segment" x="512.889968" y="110" width="107.610076" height="18" fill="#f48b43"><title>Jupyter Notebook: 12.8%</title></rect>
+<rect class="composition-segment" x="620.500044" y="110" width="75.675301" height="18" fill="#ed6565"><title>HTML: 9.0%</title></rect>
+<rect class="composition-segment" x="696.175345" y="110" width="45.395793" height="18" fill="#438cf0"><title>TypeScript: 5.4%</title></rect>
+<rect class="composition-segment" x="741.571139" y="110" width="39.485587" height="18" fill="#f16ca6"><title>C++: 4.7%</title></rect>
+<rect class="composition-segment" x="781.056726" y="110" width="19.077181" height="18" fill="#012456"><title>PowerShell: 2.3%</title></rect>
+<rect class="composition-segment" x="800.133907" y="110" width="59.866093" height="18" fill="#8795a8"><title>Other: 7.1%</title></rect>
 </g>
 <text x="20" y="157" font-size="10.5" font-weight="600" fill="#8b949e" text-anchor="start" textLength="153.72" lengthAdjust="spacingAndGlyphs">BARS: RELATIVE TO LEADER</text>
 <text x="860" y="157" font-size="10.5" font-weight="600" fill="#8b949e" text-anchor="end" textLength="32.025" lengthAdjust="spacingAndGlyphs">SHARE</text>
@@ -50,7 +50,7 @@
 <text x="36" y="258" font-size="13" font-weight="400" fill="#c9d1d9" text-anchor="start" textLength="79.3" lengthAdjust="spacingAndGlyphs">JavaScript</text>
 <text x="860" y="258" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="end" textLength="39.65" lengthAdjust="spacingAndGlyphs">13.8%</text>
 <rect x="180" y="246" width="612" height="16" rx="4" fill="#21262d"/>
-<rect class="language-fill" x="180" y="246" width="294.587156" height="16" rx="4" fill="url(#lang-2)"/>
+<rect class="language-fill" x="180" y="246" width="294.571196" height="16" rx="4" fill="url(#lang-2)"/>
 <circle cx="24" cy="288" r="4" fill="#f48b43"/>
 <text x="36" y="292" font-size="13" font-weight="400" fill="#c9d1d9" text-anchor="start" textLength="126.88" lengthAdjust="spacingAndGlyphs">Jupyter Notebook</text>
 <text x="860" y="292" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="end" textLength="39.65" lengthAdjust="spacingAndGlyphs">12.8%</text>
@@ -60,7 +60,7 @@
 <text x="36" y="326" font-size="13" font-weight="400" fill="#c9d1d9" text-anchor="start" textLength="31.72" lengthAdjust="spacingAndGlyphs">HTML</text>
 <text x="860" y="326" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="end" textLength="31.72" lengthAdjust="spacingAndGlyphs">9.0%</text>
 <rect x="180" y="314" width="612" height="16" rx="4" fill="#21262d"/>
-<rect class="language-fill" x="180" y="314" width="192.151136" height="16" rx="4" fill="url(#lang-4)"/>
+<rect class="language-fill" x="180" y="314" width="192.150673" height="16" rx="4" fill="url(#lang-4)"/>
 <circle cx="24" cy="356" r="4" fill="#438cf0"/>
 <text x="36" y="360" font-size="13" font-weight="400" fill="#c9d1d9" text-anchor="start" textLength="79.3" lengthAdjust="spacingAndGlyphs">TypeScript</text>
 <text x="860" y="360" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="end" textLength="31.72" lengthAdjust="spacingAndGlyphs">5.4%</text>
@@ -75,12 +75,12 @@
 <text x="36" y="428" font-size="13" font-weight="400" fill="#c9d1d9" text-anchor="start" textLength="79.3" lengthAdjust="spacingAndGlyphs">PowerShell</text>
 <text x="860" y="428" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="end" textLength="31.72" lengthAdjust="spacingAndGlyphs">2.3%</text>
 <rect x="180" y="416" width="612" height="16" rx="4" fill="#21262d"/>
-<rect class="language-fill" x="180" y="416" width="48.440359" height="16" rx="4" fill="url(#lang-7)"/>
+<rect class="language-fill" x="180" y="416" width="48.439756" height="16" rx="4" fill="url(#lang-7)"/>
 <circle cx="24" cy="458" r="4" fill="#8795a8"/>
 <text x="36" y="462" font-size="13" font-weight="400" fill="#c9d1d9" text-anchor="start" textLength="39.65" lengthAdjust="spacingAndGlyphs">Other</text>
 <text x="860" y="462" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="end" textLength="31.72" lengthAdjust="spacingAndGlyphs">7.1%</text>
 <rect x="180" y="450" width="612" height="16" rx="4" fill="#21262d"/>
-<rect class="language-fill" x="180" y="450" width="151.991752" height="16" rx="4" fill="url(#lang-8)"/>
+<rect class="language-fill" x="180" y="450" width="152.008778" height="16" rx="4" fill="url(#lang-8)"/>
 <path d="M20 487H860" stroke="#30363d"/>
 <text x="20" y="508" font-size="10.5" font-weight="400" fill="#8b949e" text-anchor="start" textLength="313.845" lengthAdjust="spacingAndGlyphs">Public + private; selected vendor repos excluded.</text>
 <text x="20" y="524" font-size="10.5" font-weight="400" fill="#8b949e" text-anchor="start" textLength="345.87" lengthAdjust="spacingAndGlyphs">Repository composition, not authorship or coding time.</text>
