@@ -6,7 +6,7 @@
 </defs>
 <rect x="0.5" y="0.5" width="879" height="325" rx="8" fill="#ffffff" stroke="#d8dee4"/>
 <text x="20" y="38" font-size="19" font-weight="600" fill="#1f2328" text-anchor="start" textLength="150.67" lengthAdjust="spacingAndGlyphs">Coding Rhythm</text>
-<text x="20" y="58" font-size="11" font-weight="400" fill="#656d76" text-anchor="start" textLength="570.35" lengthAdjust="spacingAndGlyphs">2012 authored commits across 66 repositories - peak 14:00 - busiest Mon - Asia/Taipei</text>
+<text x="20" y="58" font-size="11" font-weight="400" fill="#656d76" text-anchor="start" textLength="570.35" lengthAdjust="spacingAndGlyphs">2020 authored commits across 67 repositories - peak 14:00 - busiest Mon - Asia/Taipei</text>
 <path d="M20 74H860" stroke="url(#spectrum)" stroke-width="3" opacity=".55" filter="url(#glow)"/>
 <text x="20" y="100" font-size="10" font-weight="400" fill="#656d76" text-anchor="start" textLength="158.6" lengthAdjust="spacingAndGlyphs">HOURS OF DAY - ASIA/TAIPEI</text>
 <rect x="26.65" y="157.68" width="21.70" height="14.32" rx="2" fill="url(#spectrum)" opacity="0.95"/>
@@ -24,8 +24,8 @@
 <rect x="446.65" y="135.36" width="21.70" height="36.64" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="481.65" y="144.82" width="21.70" height="27.18" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="516.65" y="114.00" width="21.70" height="58.00" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="551.65" y="120.55" width="21.70" height="51.45" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="586.65" y="120.07" width="21.70" height="51.93" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="551.65" y="119.58" width="21.70" height="52.42" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="586.65" y="119.10" width="21.70" height="52.90" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="621.65" y="125.41" width="21.70" height="46.59" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="656.65" y="143.85" width="21.70" height="28.15" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="691.65" y="157.44" width="21.70" height="14.56" rx="2" fill="url(#spectrum)" opacity="0.95"/>
@@ -45,7 +45,7 @@
 <rect x="42.80" y="227.00" width="74.40" height="48.00" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="162.80" y="230.31" width="74.40" height="44.69" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="282.80" y="242.87" width="74.40" height="32.13" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="402.80" y="243.77" width="74.40" height="31.23" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="402.80" y="242.97" width="74.40" height="32.03" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="522.80" y="244.37" width="74.40" height="30.63" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="642.80" y="265.46" width="74.40" height="9.54" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="762.80" y="269.18" width="74.40" height="5.82" rx="2" fill="url(#spectrum)" opacity="0.95"/>

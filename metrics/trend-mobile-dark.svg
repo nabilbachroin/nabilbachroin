@@ -42,13 +42,13 @@
 <text x="244" y="268" font-size="10" font-weight="600" fill="#c9d1d9" text-anchor="middle" textLength="24.4" lengthAdjust="spacingAndGlyphs">2025</text>
 <text x="244" y="282" font-size="9" font-weight="400" fill="#8b949e" text-anchor="middle" textLength="43.92" lengthAdjust="spacingAndGlyphs">14 repos</text>
 <rect x="288.80" y="100.00" width="38.40" height="150" rx="4" fill="#21262d"/>
-<rect x="288.80" y="100.00" width="38.40" height="7.16" fill="#555555"/>
-<rect x="288.80" y="107.16" width="38.40" height="40.62" fill="#3572A5"/>
-<rect x="288.80" y="147.78" width="38.40" height="52.67" fill="#f1e05a"/>
-<rect x="288.80" y="200.45" width="38.40" height="14.28" fill="#e34c26"/>
-<rect x="288.80" y="214.73" width="38.40" height="35.27" fill="#8294a8"/>
+<rect x="288.80" y="100.00" width="38.40" height="6.84" fill="#555555"/>
+<rect x="288.80" y="106.84" width="38.40" height="38.77" fill="#3572A5"/>
+<rect x="288.80" y="145.61" width="38.40" height="51.39" fill="#f1e05a"/>
+<rect x="288.80" y="197.00" width="38.40" height="16.29" fill="#e34c26"/>
+<rect x="288.80" y="213.29" width="38.40" height="36.71" fill="#8294a8"/>
 <text x="308" y="268" font-size="10" font-weight="600" fill="#c9d1d9" text-anchor="middle" textLength="24.4" lengthAdjust="spacingAndGlyphs">2026</text>
-<text x="308" y="282" font-size="9" font-weight="400" fill="#8b949e" text-anchor="middle" textLength="43.92" lengthAdjust="spacingAndGlyphs">21 repos</text>
+<text x="308" y="282" font-size="9" font-weight="400" fill="#8b949e" text-anchor="middle" textLength="43.92" lengthAdjust="spacingAndGlyphs">22 repos</text>
 <rect x="20.00" y="296.50" width="9" height="9" rx="2" fill="#555555"/>
 <text x="35" y="304" font-size="9" font-weight="400" fill="#c9d1d9" text-anchor="start" textLength="5.49" lengthAdjust="spacingAndGlyphs">C</text>
 <rect x="56.49" y="296.50" width="9" height="9" rx="2" fill="#DA5B0B"/>
