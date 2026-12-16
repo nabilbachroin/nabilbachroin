@@ -6,7 +6,7 @@
 </defs>
 <rect x="0.5" y="0.5" width="359" height="305" rx="8" fill="#ffffff" stroke="#d8dee4"/>
 <text x="20" y="38" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start" textLength="126.88" lengthAdjust="spacingAndGlyphs">Coding Rhythm</text>
-<text x="20" y="58" font-size="9.5" font-weight="400" fill="#656d76" text-anchor="start" textLength="208.62" lengthAdjust="spacingAndGlyphs">2137 commits - 68 repos - peak 14:00</text>
+<text x="20" y="58" font-size="9.5" font-weight="400" fill="#656d76" text-anchor="start" textLength="208.62" lengthAdjust="spacingAndGlyphs">2139 commits - 68 repos - peak 14:00</text>
 <path d="M20 74H340" stroke="url(#spectrum)" stroke-width="3" opacity=".55" filter="url(#glow)"/>
 <text x="20" y="100" font-size="9" font-weight="400" fill="#656d76" text-anchor="start" textLength="76.86" lengthAdjust="spacingAndGlyphs">HOURS - TAIPEI</text>
 <rect x="22.53" y="149.19" width="8.27" height="10.81" rx="2" fill="url(#spectrum)" opacity="0.95"/>
@@ -30,7 +30,7 @@
 <rect x="262.53" y="138.74" width="8.27" height="21.26" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="275.87" y="148.45" width="8.27" height="11.55" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="289.20" y="153.40" width="8.27" height="6.60" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="302.53" y="150.29" width="8.27" height="9.71" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="302.53" y="149.92" width="8.27" height="10.08" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="315.87" y="144.06" width="8.27" height="15.94" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="329.20" y="145.89" width="8.27" height="14.11" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <text x="26.6667" y="175" font-size="9" font-weight="400" fill="#656d76" text-anchor="middle" textLength="10.98" lengthAdjust="spacingAndGlyphs">00</text>
@@ -40,7 +40,7 @@
 <text x="20" y="201" font-size="9" font-weight="400" fill="#656d76" text-anchor="start" textLength="65.88" lengthAdjust="spacingAndGlyphs">DAYS OF WEEK</text>
 <rect x="28.69" y="215.00" width="28.34" height="40.00" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="74.40" y="217.37" width="28.34" height="37.63" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="120.11" y="228.96" width="28.34" height="26.04" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="120.11" y="228.81" width="28.34" height="26.19" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="165.83" y="228.33" width="28.34" height="26.67" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="211.54" y="229.60" width="28.34" height="25.40" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="257.26" y="246.72" width="28.34" height="8.28" rx="2" fill="url(#spectrum)" opacity="0.95"/>
