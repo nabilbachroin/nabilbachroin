@@ -13,127 +13,127 @@
 <path d="M20 76H860" stroke="url(#spectrum)" stroke-width="5" opacity=".25" filter="url(#glow)"/>
 <path d="M20 76H860" stroke="url(#spectrum)" stroke-width="1.5"/>
 <text x="20" y="105" font-size="10" font-weight="600" fill="#8b949e" text-anchor="start" textLength="30.5" lengthAdjust="spacingAndGlyphs">TOTAL</text>
-<text x="20" y="137" font-size="24" font-weight="700" fill="#20bcd4" text-anchor="start" textLength="73.2" lengthAdjust="spacingAndGlyphs">1,720</text>
+<text x="20" y="137" font-size="24" font-weight="700" fill="#20bcd4" text-anchor="start" textLength="73.2" lengthAdjust="spacingAndGlyphs">1,744</text>
 <text x="20" y="156" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start" textLength="79.3" lengthAdjust="spacingAndGlyphs">contributions</text>
 <path d="M218 96V157" stroke="#30363d"/>
 <text x="230" y="105" font-size="10" font-weight="600" fill="#8b949e" text-anchor="start" textLength="67.1" lengthAdjust="spacingAndGlyphs">ACTIVE DAYS</text>
-<text x="230" y="137" font-size="24" font-weight="700" fill="#38c976" text-anchor="start" textLength="43.92" lengthAdjust="spacingAndGlyphs">189</text>
+<text x="230" y="137" font-size="24" font-weight="700" fill="#38c976" text-anchor="start" textLength="43.92" lengthAdjust="spacingAndGlyphs">190</text>
 <text x="230" y="156" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start" textLength="73.2" lengthAdjust="spacingAndGlyphs">within range</text>
 <path d="M428 96V157" stroke="#30363d"/>
 <text x="440" y="105" font-size="10" font-weight="600" fill="#8b949e" text-anchor="start" textLength="42.7" lengthAdjust="spacingAndGlyphs">CURRENT</text>
-<text x="440" y="137" font-size="24" font-weight="700" fill="#a58af5" text-anchor="start" textLength="29.28" lengthAdjust="spacingAndGlyphs">24</text>
+<text x="440" y="137" font-size="24" font-weight="700" fill="#a58af5" text-anchor="start" textLength="29.28" lengthAdjust="spacingAndGlyphs">25</text>
 <text x="440" y="156" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start" textLength="61" lengthAdjust="spacingAndGlyphs">day streak</text>
 <path d="M638 96V157" stroke="#30363d"/>
 <text x="650" y="105" font-size="10" font-weight="600" fill="#8b949e" text-anchor="start" textLength="24.4" lengthAdjust="spacingAndGlyphs">BEST</text>
-<text x="650" y="137" font-size="24" font-weight="700" fill="#f16ca6" text-anchor="start" textLength="29.28" lengthAdjust="spacingAndGlyphs">24</text>
+<text x="650" y="137" font-size="24" font-weight="700" fill="#f16ca6" text-anchor="start" textLength="29.28" lengthAdjust="spacingAndGlyphs">25</text>
 <text x="650" y="156" font-size="10" font-weight="400" fill="#8b949e" text-anchor="start" textLength="61" lengthAdjust="spacingAndGlyphs">day streak</text>
 <text x="20" y="184" font-size="10" font-weight="600" fill="#8b949e" text-anchor="start" textLength="97.6" lengthAdjust="spacingAndGlyphs">ACTIVITY SIGNALS</text>
 <circle cx="24" cy="209" r="3.5" fill="#20bcd4"/>
 <text x="34" y="213" font-size="10.5" font-weight="600" fill="#c9d1d9" text-anchor="start" textLength="102.48" lengthAdjust="spacingAndGlyphs">ACTIVE WEEKS  51</text>
 <circle cx="234" cy="209" r="3.5" fill="#38c976"/>
-<text x="244" y="213" font-size="10.5" font-weight="600" fill="#c9d1d9" text-anchor="start" textLength="134.505" lengthAdjust="spacingAndGlyphs">AVG / ACTIVE DAY  9.1</text>
+<text x="244" y="213" font-size="10.5" font-weight="600" fill="#c9d1d9" text-anchor="start" textLength="134.505" lengthAdjust="spacingAndGlyphs">AVG / ACTIVE DAY  9.2</text>
 <circle cx="444" cy="209" r="3.5" fill="#a58af5"/>
 <text x="454" y="213" font-size="10.5" font-weight="600" fill="#c9d1d9" text-anchor="start" textLength="76.86" lengthAdjust="spacingAndGlyphs">PEAK DAY  69</text>
 <circle cx="654" cy="209" r="3.5" fill="#f16ca6"/>
-<text x="664" y="213" font-size="10.5" font-weight="600" fill="#c9d1d9" text-anchor="start" textLength="134.505" lengthAdjust="spacingAndGlyphs">PRIVATE ANON.  1,615+</text>
+<text x="664" y="213" font-size="10.5" font-weight="600" fill="#c9d1d9" text-anchor="start" textLength="134.505" lengthAdjust="spacingAndGlyphs">PRIVATE ANON.  1,639+</text>
 <text x="20" y="238" font-size="10" font-weight="600" fill="#8b949e" text-anchor="start" textLength="128.1" lengthAdjust="spacingAndGlyphs">ANNUAL ACTIVITY PULSE</text>
 <text x="860" y="238" font-size="9" font-weight="600" fill="#8b949e" text-anchor="end" textLength="197.64" lengthAdjust="spacingAndGlyphs">MONTHLY VOLUME / EDGE MONTHS PARTIAL</text>
 <path d="M20 407H860" stroke="#30363d"/>
 <path d="M20 373H860" stroke="#30363d" opacity=".55"/>
 <path d="M20 339H860" stroke="#30363d" opacity=".35"/>
 <g class="bar-3d" style="--delay:90ms"><title>DEC25: 9 contributions</title>
-<polygon points="41.48,393.16 71.9046,393.16 71.9046,407 41.48,407" fill="#20bcd4" opacity=".96"/>
-<polygon points="71.9046,393.16 79.9046,387.16 79.9046,401 71.9046,407" fill="#168494"/>
-<polygon points="41.48,393.16 49.48,387.16 79.9046,387.16 71.9046,393.16" fill="#5ecfe0"/>
+<polygon points="41.48,393.245 71.9046,393.245 71.9046,407 41.48,407" fill="#20bcd4" opacity=".96"/>
+<polygon points="71.9046,393.245 79.9046,387.245 79.9046,401 71.9046,407" fill="#168494"/>
+<polygon points="41.48,393.245 49.48,387.245 79.9046,387.245 71.9046,393.245" fill="#5ecfe0"/>
 </g>
-<text x="60.6923" y="380.16" font-size="9.5" font-weight="700" fill="#20bcd4" text-anchor="middle" textLength="5.795" lengthAdjust="spacingAndGlyphs">9</text>
+<text x="60.6923" y="380.245" font-size="9.5" font-weight="700" fill="#20bcd4" text-anchor="middle" textLength="5.795" lengthAdjust="spacingAndGlyphs">9</text>
 <text x="60.6923" y="427" font-size="8.5" font-weight="600" fill="#8b949e" text-anchor="middle" textLength="25.925" lengthAdjust="spacingAndGlyphs">DEC25</text>
 <g class="bar-3d" style="--delay:155ms"><title>JAN26: 27 contributions</title>
-<polygon points="104.865,389.481 135.289,389.481 135.289,407 104.865,407" fill="#20bcd4" opacity=".96"/>
-<polygon points="135.289,389.481 143.289,383.481 143.289,401 135.289,407" fill="#168494"/>
-<polygon points="104.865,389.481 112.865,383.481 143.289,383.481 135.289,389.481" fill="#5ecfe0"/>
+<polygon points="104.865,389.734 135.289,389.734 135.289,407 104.865,407" fill="#20bcd4" opacity=".96"/>
+<polygon points="135.289,389.734 143.289,383.734 143.289,401 135.289,407" fill="#168494"/>
+<polygon points="104.865,389.734 112.865,383.734 143.289,383.734 135.289,389.734" fill="#5ecfe0"/>
 </g>
-<text x="124.077" y="376.481" font-size="9.5" font-weight="700" fill="#20bcd4" text-anchor="middle" textLength="11.59" lengthAdjust="spacingAndGlyphs">27</text>
+<text x="124.077" y="376.734" font-size="9.5" font-weight="700" fill="#20bcd4" text-anchor="middle" textLength="11.59" lengthAdjust="spacingAndGlyphs">27</text>
 <text x="124.077" y="427" font-size="8.5" font-weight="600" fill="#8b949e" text-anchor="middle" textLength="25.925" lengthAdjust="spacingAndGlyphs">JAN26</text>
 <g class="bar-3d" style="--delay:220ms"><title>FEB: 28 contributions</title>
-<polygon points="168.249,389.277 198.674,389.277 198.674,407 168.249,407" fill="#20bcd4" opacity=".96"/>
-<polygon points="198.674,389.277 206.674,383.277 206.674,401 198.674,407" fill="#168494"/>
-<polygon points="168.249,389.277 176.249,383.277 206.674,383.277 198.674,389.277" fill="#5ecfe0"/>
+<polygon points="168.249,389.539 198.674,389.539 198.674,407 168.249,407" fill="#20bcd4" opacity=".96"/>
+<polygon points="198.674,389.539 206.674,383.539 206.674,401 198.674,407" fill="#168494"/>
+<polygon points="168.249,389.539 176.249,383.539 206.674,383.539 198.674,389.539" fill="#5ecfe0"/>
 </g>
-<text x="187.462" y="376.277" font-size="9.5" font-weight="700" fill="#20bcd4" text-anchor="middle" textLength="11.59" lengthAdjust="spacingAndGlyphs">28</text>
+<text x="187.462" y="376.539" font-size="9.5" font-weight="700" fill="#20bcd4" text-anchor="middle" textLength="11.59" lengthAdjust="spacingAndGlyphs">28</text>
 <text x="187.462" y="427" font-size="8.5" font-weight="600" fill="#8b949e" text-anchor="middle" textLength="15.555" lengthAdjust="spacingAndGlyphs">FEB</text>
 <g class="bar-3d" style="--delay:285ms"><title>MAR: 16 contributions</title>
-<polygon points="231.634,391.729 262.058,391.729 262.058,407 231.634,407" fill="#20bcd4" opacity=".96"/>
-<polygon points="262.058,391.729 270.058,385.729 270.058,401 262.058,407" fill="#168494"/>
-<polygon points="231.634,391.729 239.634,385.729 270.058,385.729 262.058,391.729" fill="#5ecfe0"/>
+<polygon points="231.634,391.88 262.058,391.88 262.058,407 231.634,407" fill="#20bcd4" opacity=".96"/>
+<polygon points="262.058,391.88 270.058,385.88 270.058,401 262.058,407" fill="#168494"/>
+<polygon points="231.634,391.88 239.634,385.88 270.058,385.88 262.058,391.88" fill="#5ecfe0"/>
 </g>
-<text x="250.846" y="378.729" font-size="9.5" font-weight="700" fill="#20bcd4" text-anchor="middle" textLength="11.59" lengthAdjust="spacingAndGlyphs">16</text>
+<text x="250.846" y="378.88" font-size="9.5" font-weight="700" fill="#20bcd4" text-anchor="middle" textLength="11.59" lengthAdjust="spacingAndGlyphs">16</text>
 <text x="250.846" y="427" font-size="8.5" font-weight="600" fill="#8b949e" text-anchor="middle" textLength="15.555" lengthAdjust="spacingAndGlyphs">MAR</text>
 <g class="bar-3d" style="--delay:350ms"><title>APR: 51 contributions</title>
-<polygon points="295.018,384.575 325.443,384.575 325.443,407 295.018,407" fill="#20bcd4" opacity=".96"/>
-<polygon points="325.443,384.575 333.443,378.575 333.443,401 325.443,407" fill="#168494"/>
-<polygon points="295.018,384.575 303.018,378.575 333.443,378.575 325.443,384.575" fill="#5ecfe0"/>
+<polygon points="295.018,385.054 325.443,385.054 325.443,407 295.018,407" fill="#20bcd4" opacity=".96"/>
+<polygon points="325.443,385.054 333.443,379.054 333.443,401 325.443,407" fill="#168494"/>
+<polygon points="295.018,385.054 303.018,379.054 333.443,379.054 325.443,385.054" fill="#5ecfe0"/>
 </g>
-<text x="314.231" y="371.575" font-size="9.5" font-weight="700" fill="#20bcd4" text-anchor="middle" textLength="11.59" lengthAdjust="spacingAndGlyphs">51</text>
+<text x="314.231" y="372.054" font-size="9.5" font-weight="700" fill="#20bcd4" text-anchor="middle" textLength="11.59" lengthAdjust="spacingAndGlyphs">51</text>
 <text x="314.231" y="427" font-size="8.5" font-weight="600" fill="#8b949e" text-anchor="middle" textLength="15.555" lengthAdjust="spacingAndGlyphs">APR</text>
 <g class="bar-3d" style="--delay:415ms"><title>MAY: 66 contributions</title>
-<polygon points="358.403,381.509 388.828,381.509 388.828,407 358.403,407" fill="#20bcd4" opacity=".96"/>
-<polygon points="388.828,381.509 396.828,375.509 396.828,401 388.828,407" fill="#168494"/>
-<polygon points="358.403,381.509 366.403,375.509 396.828,375.509 388.828,381.509" fill="#5ecfe0"/>
+<polygon points="358.403,382.128 388.828,382.128 388.828,407 358.403,407" fill="#20bcd4" opacity=".96"/>
+<polygon points="388.828,382.128 396.828,376.128 396.828,401 388.828,407" fill="#168494"/>
+<polygon points="358.403,382.128 366.403,376.128 396.828,376.128 388.828,382.128" fill="#5ecfe0"/>
 </g>
-<text x="377.615" y="368.509" font-size="9.5" font-weight="700" fill="#20bcd4" text-anchor="middle" textLength="11.59" lengthAdjust="spacingAndGlyphs">66</text>
+<text x="377.615" y="369.128" font-size="9.5" font-weight="700" fill="#20bcd4" text-anchor="middle" textLength="11.59" lengthAdjust="spacingAndGlyphs">66</text>
 <text x="377.615" y="427" font-size="8.5" font-weight="600" fill="#8b949e" text-anchor="middle" textLength="15.555" lengthAdjust="spacingAndGlyphs">MAY</text>
 <g class="bar-3d" style="--delay:480ms"><title>JUN: 244 contributions</title>
-<polygon points="421.788,345.124 452.212,345.124 452.212,407 421.788,407" fill="#38c976" opacity=".96"/>
-<polygon points="452.212,345.124 460.212,339.124 460.212,401 452.212,407" fill="#278d53"/>
-<polygon points="421.788,345.124 429.788,339.124 460.212,339.124 452.212,345.124" fill="#70d89c"/>
+<polygon points="421.788,347.413 452.212,347.413 452.212,407 421.788,407" fill="#38c976" opacity=".96"/>
+<polygon points="452.212,347.413 460.212,341.413 460.212,401 452.212,407" fill="#278d53"/>
+<polygon points="421.788,347.413 429.788,341.413 460.212,341.413 452.212,347.413" fill="#70d89c"/>
 </g>
-<text x="441" y="332.124" font-size="9.5" font-weight="700" fill="#38c976" text-anchor="middle" textLength="17.385" lengthAdjust="spacingAndGlyphs">244</text>
+<text x="441" y="334.413" font-size="9.5" font-weight="700" fill="#38c976" text-anchor="middle" textLength="17.385" lengthAdjust="spacingAndGlyphs">244</text>
 <text x="441" y="427" font-size="8.5" font-weight="600" fill="#8b949e" text-anchor="middle" textLength="15.555" lengthAdjust="spacingAndGlyphs">JUN</text>
 <g class="bar-3d" style="--delay:545ms"><title>JUL: 73 contributions</title>
-<polygon points="485.172,380.078 515.597,380.078 515.597,407 485.172,407" fill="#20bcd4" opacity=".96"/>
-<polygon points="515.597,380.078 523.597,374.078 523.597,401 515.597,407" fill="#168494"/>
-<polygon points="485.172,380.078 493.172,374.078 523.597,374.078 515.597,380.078" fill="#5ecfe0"/>
+<polygon points="485.172,380.763 515.597,380.763 515.597,407 485.172,407" fill="#20bcd4" opacity=".96"/>
+<polygon points="515.597,380.763 523.597,374.763 523.597,401 515.597,407" fill="#168494"/>
+<polygon points="485.172,380.763 493.172,374.763 523.597,374.763 515.597,380.763" fill="#5ecfe0"/>
 </g>
-<text x="504.385" y="367.078" font-size="9.5" font-weight="700" fill="#20bcd4" text-anchor="middle" textLength="11.59" lengthAdjust="spacingAndGlyphs">73</text>
+<text x="504.385" y="367.763" font-size="9.5" font-weight="700" fill="#20bcd4" text-anchor="middle" textLength="11.59" lengthAdjust="spacingAndGlyphs">73</text>
 <text x="504.385" y="427" font-size="8.5" font-weight="600" fill="#8b949e" text-anchor="middle" textLength="15.555" lengthAdjust="spacingAndGlyphs">JUL</text>
 <g class="bar-3d" style="--delay:610ms"><title>AUG: 96 contributions</title>
-<polygon points="548.557,375.377 578.982,375.377 578.982,407 548.557,407" fill="#20bcd4" opacity=".96"/>
-<polygon points="578.982,375.377 586.982,369.377 586.982,401 578.982,407" fill="#168494"/>
-<polygon points="548.557,375.377 556.557,369.377 586.982,369.377 578.982,375.377" fill="#5ecfe0"/>
+<polygon points="548.557,376.277 578.982,376.277 578.982,407 548.557,407" fill="#20bcd4" opacity=".96"/>
+<polygon points="578.982,376.277 586.982,370.277 586.982,401 578.982,407" fill="#168494"/>
+<polygon points="548.557,376.277 556.557,370.277 586.982,370.277 578.982,376.277" fill="#5ecfe0"/>
 </g>
-<text x="567.769" y="362.377" font-size="9.5" font-weight="700" fill="#20bcd4" text-anchor="middle" textLength="11.59" lengthAdjust="spacingAndGlyphs">96</text>
+<text x="567.769" y="363.277" font-size="9.5" font-weight="700" fill="#20bcd4" text-anchor="middle" textLength="11.59" lengthAdjust="spacingAndGlyphs">96</text>
 <text x="567.769" y="427" font-size="8.5" font-weight="600" fill="#8b949e" text-anchor="middle" textLength="15.555" lengthAdjust="spacingAndGlyphs">AUG</text>
 <g class="bar-3d" style="--delay:675ms"><title>SEP: 321 contributions</title>
-<polygon points="611.942,329.385 642.366,329.385 642.366,407 611.942,407" fill="#a58af5" opacity=".96"/>
-<polygon points="642.366,329.385 650.366,323.385 650.366,401 642.366,407" fill="#7361ac"/>
-<polygon points="611.942,329.385 619.942,323.385 650.366,323.385 642.366,329.385" fill="#beabf8"/>
+<polygon points="611.942,332.396 642.366,332.396 642.366,407 611.942,407" fill="#a58af5" opacity=".96"/>
+<polygon points="642.366,332.396 650.366,326.396 650.366,401 642.366,407" fill="#7361ac"/>
+<polygon points="611.942,332.396 619.942,326.396 650.366,326.396 642.366,332.396" fill="#beabf8"/>
 </g>
-<text x="631.154" y="316.385" font-size="9.5" font-weight="700" fill="#a58af5" text-anchor="middle" textLength="17.385" lengthAdjust="spacingAndGlyphs">321</text>
+<text x="631.154" y="319.396" font-size="9.5" font-weight="700" fill="#a58af5" text-anchor="middle" textLength="17.385" lengthAdjust="spacingAndGlyphs">321</text>
 <text x="631.154" y="427" font-size="8.5" font-weight="600" fill="#8b949e" text-anchor="middle" textLength="15.555" lengthAdjust="spacingAndGlyphs">SEP</text>
 <g class="bar-3d" style="--delay:740ms"><title>OCT: 149 contributions</title>
-<polygon points="675.326,364.543 705.751,364.543 705.751,407 675.326,407" fill="#38c976" opacity=".96"/>
-<polygon points="705.751,364.543 713.751,358.543 713.751,401 705.751,407" fill="#278d53"/>
-<polygon points="675.326,364.543 683.326,358.543 713.751,358.543 705.751,364.543" fill="#70d89c"/>
+<polygon points="675.326,365.941 705.751,365.941 705.751,407 675.326,407" fill="#38c976" opacity=".96"/>
+<polygon points="705.751,365.941 713.751,359.941 713.751,401 705.751,407" fill="#278d53"/>
+<polygon points="675.326,365.941 683.326,359.941 713.751,359.941 705.751,365.941" fill="#70d89c"/>
 </g>
-<text x="694.538" y="351.543" font-size="9.5" font-weight="700" fill="#38c976" text-anchor="middle" textLength="17.385" lengthAdjust="spacingAndGlyphs">149</text>
+<text x="694.538" y="352.941" font-size="9.5" font-weight="700" fill="#38c976" text-anchor="middle" textLength="17.385" lengthAdjust="spacingAndGlyphs">149</text>
 <text x="694.538" y="427" font-size="8.5" font-weight="600" fill="#8b949e" text-anchor="middle" textLength="15.555" lengthAdjust="spacingAndGlyphs">OCT</text>
 <g class="bar-3d" style="--delay:805ms"><title>NOV: 141 contributions</title>
-<polygon points="738.711,366.178 769.135,366.178 769.135,407 738.711,407" fill="#38c976" opacity=".96"/>
-<polygon points="769.135,366.178 777.135,360.178 777.135,401 769.135,407" fill="#278d53"/>
-<polygon points="738.711,366.178 746.711,360.178 777.135,360.178 769.135,366.178" fill="#70d89c"/>
+<polygon points="738.711,367.501 769.135,367.501 769.135,407 738.711,407" fill="#38c976" opacity=".96"/>
+<polygon points="769.135,367.501 777.135,361.501 777.135,401 769.135,407" fill="#278d53"/>
+<polygon points="738.711,367.501 746.711,361.501 777.135,361.501 769.135,367.501" fill="#70d89c"/>
 </g>
-<text x="757.923" y="353.178" font-size="9.5" font-weight="700" fill="#38c976" text-anchor="middle" textLength="17.385" lengthAdjust="spacingAndGlyphs">141</text>
+<text x="757.923" y="354.501" font-size="9.5" font-weight="700" fill="#38c976" text-anchor="middle" textLength="17.385" lengthAdjust="spacingAndGlyphs">141</text>
 <text x="757.923" y="427" font-size="8.5" font-weight="600" fill="#8b949e" text-anchor="middle" textLength="15.555" lengthAdjust="spacingAndGlyphs">NOV</text>
-<g class="bar-3d" style="--delay:870ms"><title>DEC26: 499 contributions</title>
+<g class="bar-3d" style="--delay:870ms"><title>DEC26: 523 contributions</title>
 <polygon points="802.095,293 832.52,293 832.52,407 802.095,407" fill="#f16ca6" opacity=".96"/>
 <polygon points="832.52,293 840.52,287 840.52,401 832.52,407" fill="#a94c74"/>
 <polygon points="802.095,293 810.095,287 840.52,287 832.52,293" fill="#f595bf"/>
 </g>
-<text x="821.308" y="280" font-size="9.5" font-weight="700" fill="#f16ca6" text-anchor="middle" textLength="17.385" lengthAdjust="spacingAndGlyphs">499</text>
+<text x="821.308" y="280" font-size="9.5" font-weight="700" fill="#f16ca6" text-anchor="middle" textLength="17.385" lengthAdjust="spacingAndGlyphs">523</text>
 <text x="821.308" y="427" font-size="8.5" font-weight="600" fill="#8b949e" text-anchor="middle" textLength="25.925" lengthAdjust="spacingAndGlyphs">DEC26</text>
-<path class="pulse-line" d="M60.6923,387.16 L124.077,383.481 L187.462,383.277 L250.846,385.729 L314.231,378.575 L377.615,375.509 L441,339.124 L504.385,374.078 L567.769,369.377 L631.154,323.385 L694.538,358.543 L757.923,360.178 L821.308,287" fill="none" stroke="url(#spectrum)" stroke-width="2"/>
-<circle class="beacon" cx="60.6923" cy="387.16" r="3" fill="#20bcd4" style="animation-delay:0ms"/><circle class="beacon" cx="124.077" cy="383.481" r="3" fill="#38c976" style="animation-delay:90ms"/><circle class="beacon" cx="187.462" cy="383.277" r="3" fill="#a58af5" style="animation-delay:180ms"/><circle class="beacon" cx="250.846" cy="385.729" r="3" fill="#f16ca6" style="animation-delay:270ms"/><circle class="beacon" cx="314.231" cy="378.575" r="3" fill="#20bcd4" style="animation-delay:360ms"/><circle class="beacon" cx="377.615" cy="375.509" r="3" fill="#38c976" style="animation-delay:450ms"/><circle class="beacon" cx="441" cy="339.124" r="3" fill="#a58af5" style="animation-delay:540ms"/><circle class="beacon" cx="504.385" cy="374.078" r="3" fill="#f16ca6" style="animation-delay:630ms"/><circle class="beacon" cx="567.769" cy="369.377" r="3" fill="#20bcd4" style="animation-delay:720ms"/><circle class="beacon" cx="631.154" cy="323.385" r="3" fill="#38c976" style="animation-delay:810ms"/><circle class="beacon" cx="694.538" cy="358.543" r="3" fill="#a58af5" style="animation-delay:900ms"/><circle class="beacon" cx="757.923" cy="360.178" r="3" fill="#f16ca6" style="animation-delay:990ms"/><circle class="beacon" cx="821.308" cy="287" r="3" fill="#20bcd4" style="animation-delay:1080ms"/>
+<path class="pulse-line" d="M60.6923,387.245 L124.077,383.734 L187.462,383.539 L250.846,385.88 L314.231,379.054 L377.615,376.128 L441,341.413 L504.385,374.763 L567.769,370.277 L631.154,326.396 L694.538,359.941 L757.923,361.501 L821.308,287" fill="none" stroke="url(#spectrum)" stroke-width="2"/>
+<circle class="beacon" cx="60.6923" cy="387.245" r="3" fill="#20bcd4" style="animation-delay:0ms"/><circle class="beacon" cx="124.077" cy="383.734" r="3" fill="#38c976" style="animation-delay:90ms"/><circle class="beacon" cx="187.462" cy="383.539" r="3" fill="#a58af5" style="animation-delay:180ms"/><circle class="beacon" cx="250.846" cy="385.88" r="3" fill="#f16ca6" style="animation-delay:270ms"/><circle class="beacon" cx="314.231" cy="379.054" r="3" fill="#20bcd4" style="animation-delay:360ms"/><circle class="beacon" cx="377.615" cy="376.128" r="3" fill="#38c976" style="animation-delay:450ms"/><circle class="beacon" cx="441" cy="341.413" r="3" fill="#a58af5" style="animation-delay:540ms"/><circle class="beacon" cx="504.385" cy="374.763" r="3" fill="#f16ca6" style="animation-delay:630ms"/><circle class="beacon" cx="567.769" cy="370.277" r="3" fill="#20bcd4" style="animation-delay:720ms"/><circle class="beacon" cx="631.154" cy="326.396" r="3" fill="#38c976" style="animation-delay:810ms"/><circle class="beacon" cx="694.538" cy="359.941" r="3" fill="#a58af5" style="animation-delay:900ms"/><circle class="beacon" cx="757.923" cy="361.501" r="3" fill="#f16ca6" style="animation-delay:990ms"/><circle class="beacon" cx="821.308" cy="287" r="3" fill="#20bcd4" style="animation-delay:1080ms"/>
 <rect class="scanner" x="20" y="260" width="2" height="157" fill="#ffffff" opacity=".24" style="--travel:838px"/>
 <text x="20" y="454" font-size="9.5" font-weight="600" fill="#8b949e" text-anchor="start" textLength="127.49" lengthAdjust="spacingAndGlyphs">PEAK 69 ON 11 JUN 2026</text>
 <text x="635" y="454" font-size="8.5" font-weight="600" fill="#8b949e" text-anchor="start" textLength="15.555" lengthAdjust="spacingAndGlyphs">LOW</text>

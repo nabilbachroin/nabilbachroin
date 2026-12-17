@@ -152,10 +152,10 @@ Repository commits include all authors on the default branch. Grouped projects s
 <!-- LANGUAGES:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/languages-mobile-dark.svg?v=73da2801df87" />
-    <source media="(max-width: 600px)" srcset="./metrics/languages-mobile.svg?v=890f33a7c130" />
-    <source media="(prefers-color-scheme: dark)" srcset="./metrics/languages-dark.svg?v=d81c35042107" />
-    <img alt="Repository language mix" src="./metrics/languages.svg?v=1cd044000f95" width="880" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/languages-mobile-dark.svg?v=5d66cf2a7993" />
+    <source media="(max-width: 600px)" srcset="./metrics/languages-mobile.svg?v=1b4b24ce62cc" />
+    <source media="(prefers-color-scheme: dark)" srcset="./metrics/languages-dark.svg?v=f745dc7d476b" />
+    <img alt="Repository language mix" src="./metrics/languages.svg?v=9c92e290aa45" width="880" />
   </picture>
 </p>
 <!-- LANGUAGES:END -->
@@ -163,8 +163,8 @@ Repository commits include all authors on the default branch. Grouped projects s
 <!-- TREND:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/trend-mobile-dark.svg?v=87921bf27b61" />
-    <source media="(max-width: 600px)" srcset="./metrics/trend-mobile.svg?v=6179af1c014a" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/trend-mobile-dark.svg?v=7465617cff6f" />
+    <source media="(max-width: 600px)" srcset="./metrics/trend-mobile.svg?v=913e60835a93" />
     <source media="(prefers-color-scheme: dark)" srcset="./metrics/trend-dark.svg?v=db3da131e479" />
     <img alt="Repository language composition by year" src="./metrics/trend.svg?v=27597e54fc61" width="880" />
   </picture>
@@ -174,10 +174,10 @@ Repository commits include all authors on the default branch. Grouped projects s
 <!-- HABITS:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/habits-mobile-dark.svg?v=9cc2353adf05" />
-    <source media="(max-width: 600px)" srcset="./metrics/habits-mobile.svg?v=738e4676e2d3" />
-    <source media="(prefers-color-scheme: dark)" srcset="./metrics/habits-dark.svg?v=847eac2876c3" />
-    <img alt="Authored commit rhythm by hour and weekday" src="./metrics/habits.svg?v=ba7690add30b" width="880" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/habits-mobile-dark.svg?v=0d2f3a48c27c" />
+    <source media="(max-width: 600px)" srcset="./metrics/habits-mobile.svg?v=8186f77db887" />
+    <source media="(prefers-color-scheme: dark)" srcset="./metrics/habits-dark.svg?v=a92ae85f85b3" />
+    <img alt="Authored commit rhythm by hour and weekday" src="./metrics/habits.svg?v=13fbe1a1e663" width="880" />
   </picture>
 </p>
 <!-- HABITS:END -->
@@ -197,10 +197,10 @@ Repository commits include all authors on the default branch. Grouped projects s
 <!-- OVERVIEW:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/overview-mobile-dark.svg?v=25d154eee020" />
-    <source media="(max-width: 600px)" srcset="./metrics/overview-mobile.svg?v=492594ed6c98" />
-    <source media="(prefers-color-scheme: dark)" srcset="./metrics/overview-dark.svg?v=8127006108f1" />
-    <img alt="Contribution Activity Console" src="./metrics/overview.svg?v=36f5c8186ef4" width="880" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/overview-mobile-dark.svg?v=fa2039cdf147" />
+    <source media="(max-width: 600px)" srcset="./metrics/overview-mobile.svg?v=1519f2064dc3" />
+    <source media="(prefers-color-scheme: dark)" srcset="./metrics/overview-dark.svg?v=fa94d899b032" />
+    <img alt="Contribution Activity Console" src="./metrics/overview.svg?v=53120124e2c1" width="880" />
   </picture>
 </p>
 <!-- OVERVIEW:END -->
