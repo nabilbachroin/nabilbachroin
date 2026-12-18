@@ -152,10 +152,10 @@ Repository commits include all authors on the default branch. Grouped projects s
 <!-- LANGUAGES:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/languages-mobile-dark.svg?v=5d66cf2a7993" />
-    <source media="(max-width: 600px)" srcset="./metrics/languages-mobile.svg?v=1b4b24ce62cc" />
-    <source media="(prefers-color-scheme: dark)" srcset="./metrics/languages-dark.svg?v=f745dc7d476b" />
-    <img alt="Repository language mix" src="./metrics/languages.svg?v=9c92e290aa45" width="880" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/languages-mobile-dark.svg?v=75fa6717068d" />
+    <source media="(max-width: 600px)" srcset="./metrics/languages-mobile.svg?v=ee44e21e30ad" />
+    <source media="(prefers-color-scheme: dark)" srcset="./metrics/languages-dark.svg?v=db1b7a3ef8f5" />
+    <img alt="Repository language mix" src="./metrics/languages.svg?v=628670db0b43" width="880" />
   </picture>
 </p>
 <!-- LANGUAGES:END -->
@@ -163,10 +163,10 @@ Repository commits include all authors on the default branch. Grouped projects s
 <!-- TREND:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/trend-mobile-dark.svg?v=7465617cff6f" />
-    <source media="(max-width: 600px)" srcset="./metrics/trend-mobile.svg?v=913e60835a93" />
-    <source media="(prefers-color-scheme: dark)" srcset="./metrics/trend-dark.svg?v=db3da131e479" />
-    <img alt="Repository language composition by year" src="./metrics/trend.svg?v=27597e54fc61" width="880" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/trend-mobile-dark.svg?v=e25acc4a5b8e" />
+    <source media="(max-width: 600px)" srcset="./metrics/trend-mobile.svg?v=2d98b5582f3c" />
+    <source media="(prefers-color-scheme: dark)" srcset="./metrics/trend-dark.svg?v=23e93cbebe6b" />
+    <img alt="Repository language composition by year" src="./metrics/trend.svg?v=9fe3ba94d5b9" width="880" />
   </picture>
 </p>
 <!-- TREND:END -->
@@ -174,10 +174,10 @@ Repository commits include all authors on the default branch. Grouped projects s
 <!-- HABITS:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/habits-mobile-dark.svg?v=0d2f3a48c27c" />
-    <source media="(max-width: 600px)" srcset="./metrics/habits-mobile.svg?v=8186f77db887" />
-    <source media="(prefers-color-scheme: dark)" srcset="./metrics/habits-dark.svg?v=a92ae85f85b3" />
-    <img alt="Authored commit rhythm by hour and weekday" src="./metrics/habits.svg?v=13fbe1a1e663" width="880" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/habits-mobile-dark.svg?v=ba60c489c291" />
+    <source media="(max-width: 600px)" srcset="./metrics/habits-mobile.svg?v=61e2814d176d" />
+    <source media="(prefers-color-scheme: dark)" srcset="./metrics/habits-dark.svg?v=abd6bbd98264" />
+    <img alt="Authored commit rhythm by hour and weekday" src="./metrics/habits.svg?v=edf050f08d45" width="880" />
   </picture>
 </p>
 <!-- HABITS:END -->
@@ -197,10 +197,10 @@ Repository commits include all authors on the default branch. Grouped projects s
 <!-- OVERVIEW:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/overview-mobile-dark.svg?v=fa2039cdf147" />
-    <source media="(max-width: 600px)" srcset="./metrics/overview-mobile.svg?v=1519f2064dc3" />
-    <source media="(prefers-color-scheme: dark)" srcset="./metrics/overview-dark.svg?v=fa94d899b032" />
-    <img alt="Contribution Activity Console" src="./metrics/overview.svg?v=53120124e2c1" width="880" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/overview-mobile-dark.svg?v=9da4e54fbdba" />
+    <source media="(max-width: 600px)" srcset="./metrics/overview-mobile.svg?v=c72e54e7c82e" />
+    <source media="(prefers-color-scheme: dark)" srcset="./metrics/overview-dark.svg?v=d3a21203f2af" />
+    <img alt="Contribution Activity Console" src="./metrics/overview.svg?v=4d9156e2e8d6" width="880" />
   </picture>
 </p>
 <!-- OVERVIEW:END -->
