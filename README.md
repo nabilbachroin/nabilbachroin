@@ -174,10 +174,10 @@ Repository commits include all authors on the default branch. Grouped projects s
 <!-- HABITS:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/habits-mobile-dark.svg?v=ba60c489c291" />
-    <source media="(max-width: 600px)" srcset="./metrics/habits-mobile.svg?v=61e2814d176d" />
-    <source media="(prefers-color-scheme: dark)" srcset="./metrics/habits-dark.svg?v=abd6bbd98264" />
-    <img alt="Authored commit rhythm by hour and weekday" src="./metrics/habits.svg?v=edf050f08d45" width="880" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/habits-mobile-dark.svg?v=0eba0753262e" />
+    <source media="(max-width: 600px)" srcset="./metrics/habits-mobile.svg?v=fb8f3109d800" />
+    <source media="(prefers-color-scheme: dark)" srcset="./metrics/habits-dark.svg?v=ab8071145846" />
+    <img alt="Authored commit rhythm by hour and weekday" src="./metrics/habits.svg?v=197df38ae781" width="880" />
   </picture>
 </p>
 <!-- HABITS:END -->
@@ -197,10 +197,10 @@ Repository commits include all authors on the default branch. Grouped projects s
 <!-- OVERVIEW:START -->
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/overview-mobile-dark.svg?v=3eaaeed0e9ef" />
-    <source media="(max-width: 600px)" srcset="./metrics/overview-mobile.svg?v=144a10344de5" />
-    <source media="(prefers-color-scheme: dark)" srcset="./metrics/overview-dark.svg?v=f77c6aedc1da" />
-    <img alt="Contribution Activity Console" src="./metrics/overview.svg?v=78a515def1a2" width="880" />
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./metrics/overview-mobile-dark.svg?v=cc0982157470" />
+    <source media="(max-width: 600px)" srcset="./metrics/overview-mobile.svg?v=ea7d474f506e" />
+    <source media="(prefers-color-scheme: dark)" srcset="./metrics/overview-dark.svg?v=af311272d8fd" />
+    <img alt="Contribution Activity Console" src="./metrics/overview.svg?v=fcebebd733f3" width="880" />
   </picture>
 </p>
 <!-- OVERVIEW:END -->
