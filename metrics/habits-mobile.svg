@@ -6,41 +6,41 @@
 </defs>
 <rect x="0.5" y="0.5" width="359" height="305" rx="8" fill="#ffffff" stroke="#d8dee4"/>
 <text x="20" y="38" font-size="16" font-weight="600" fill="#1f2328" text-anchor="start" textLength="126.88" lengthAdjust="spacingAndGlyphs">Coding Rhythm</text>
-<text x="20" y="58" font-size="9.5" font-weight="400" fill="#656d76" text-anchor="start" textLength="208.62" lengthAdjust="spacingAndGlyphs">2184 commits - 68 repos - peak 14:00</text>
+<text x="20" y="58" font-size="9.5" font-weight="400" fill="#656d76" text-anchor="start" textLength="208.62" lengthAdjust="spacingAndGlyphs">2222 commits - 69 repos - peak 14:00</text>
 <path d="M20 74H340" stroke="url(#spectrum)" stroke-width="3" opacity=".55" filter="url(#glow)"/>
 <text x="20" y="100" font-size="9" font-weight="400" fill="#656d76" text-anchor="start" textLength="76.86" lengthAdjust="spacingAndGlyphs">HOURS - TAIPEI</text>
 <rect x="22.53" y="149.51" width="8.27" height="10.49" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="35.87" y="156.33" width="8.27" height="3.67" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="49.20" y="158.25" width="8.27" height="1.75" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="35.87" y="156.11" width="8.27" height="3.89" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="49.20" y="158.31" width="8.27" height="1.69" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="62.53" y="158.50" width="8.27" height="1.50" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="75.87" y="158.50" width="8.27" height="1.50" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="89.20" y="158.50" width="8.27" height="1.50" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="102.53" y="158.25" width="8.27" height="1.75" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="115.87" y="157.55" width="8.27" height="2.45" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="129.20" y="156.85" width="8.27" height="3.15" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="142.53" y="152.65" width="8.27" height="7.35" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="155.87" y="139.54" width="8.27" height="20.46" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="169.20" y="123.44" width="8.27" height="36.56" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="182.53" y="130.97" width="8.27" height="29.03" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="195.87" y="139.36" width="8.27" height="20.64" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="102.53" y="158.31" width="8.27" height="1.69" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="115.87" y="157.63" width="8.27" height="2.37" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="129.20" y="156.62" width="8.27" height="3.38" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="142.53" y="152.90" width="8.27" height="7.10" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="155.87" y="140.21" width="8.27" height="19.79" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="169.20" y="124.65" width="8.27" height="35.35" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="182.53" y="131.93" width="8.27" height="28.07" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="195.87" y="140.04" width="8.27" height="19.96" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="209.20" y="114.00" width="8.27" height="46.00" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="222.53" y="118.72" width="8.27" height="41.28" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="235.87" y="115.92" width="8.27" height="44.08" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="249.20" y="125.02" width="8.27" height="34.98" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="262.53" y="139.71" width="8.27" height="20.29" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="275.87" y="148.98" width="8.27" height="11.02" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="289.20" y="153.53" width="8.27" height="6.47" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="302.53" y="150.03" width="8.27" height="9.97" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="315.87" y="144.78" width="8.27" height="15.22" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="329.20" y="146.53" width="8.27" height="13.47" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="222.53" y="119.75" width="8.27" height="40.25" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="235.87" y="117.04" width="8.27" height="42.96" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="249.20" y="126.18" width="8.27" height="33.82" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="262.53" y="140.38" width="8.27" height="19.62" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="275.87" y="149.35" width="8.27" height="10.65" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="289.20" y="153.07" width="8.27" height="6.93" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="302.53" y="147.82" width="8.27" height="12.18" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="315.87" y="145.29" width="8.27" height="14.71" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="329.20" y="146.98" width="8.27" height="13.02" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <text x="26.6667" y="175" font-size="9" font-weight="400" fill="#656d76" text-anchor="middle" textLength="10.98" lengthAdjust="spacingAndGlyphs">00</text>
 <text x="106.667" y="175" font-size="9" font-weight="400" fill="#656d76" text-anchor="middle" textLength="10.98" lengthAdjust="spacingAndGlyphs">06</text>
 <text x="186.667" y="175" font-size="9" font-weight="400" fill="#656d76" text-anchor="middle" textLength="10.98" lengthAdjust="spacingAndGlyphs">12</text>
 <text x="266.667" y="175" font-size="9" font-weight="400" fill="#656d76" text-anchor="middle" textLength="10.98" lengthAdjust="spacingAndGlyphs">18</text>
 <text x="20" y="201" font-size="9" font-weight="400" fill="#656d76" text-anchor="start" textLength="65.88" lengthAdjust="spacingAndGlyphs">DAYS OF WEEK</text>
 <rect x="28.69" y="215.00" width="28.34" height="40.00" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="74.40" y="217.03" width="28.34" height="37.97" rx="2" fill="url(#spectrum)" opacity="0.95"/>
-<rect x="120.11" y="229.04" width="28.34" height="25.96" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="74.40" y="215.39" width="28.34" height="39.61" rx="2" fill="url(#spectrum)" opacity="0.95"/>
+<rect x="120.11" y="227.71" width="28.34" height="27.29" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="165.83" y="227.71" width="28.34" height="27.29" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="211.54" y="228.65" width="28.34" height="26.35" rx="2" fill="url(#spectrum)" opacity="0.95"/>
 <rect x="257.26" y="246.81" width="28.34" height="8.19" rx="2" fill="url(#spectrum)" opacity="0.95"/>

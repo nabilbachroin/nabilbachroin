@@ -37,18 +37,18 @@
 <rect x="560.00" y="229.07" width="96.00" height="17.16" fill="#3572A5"/>
 <rect x="560.00" y="246.23" width="96.00" height="14.89" fill="#f1e05a"/>
 <rect x="560.00" y="261.12" width="96.00" height="10.15" fill="#e34c26"/>
-<rect x="560.00" y="271.27" width="96.00" height="14.66" fill="#0298c3"/>
-<rect x="560.00" y="285.94" width="96.00" height="4.06" fill="#8294a8"/>
+<rect x="560.00" y="271.27" width="96.00" height="18.73" fill="#8294a8"/>
 <text x="608" y="308" font-size="11" font-weight="600" fill="#424a53" text-anchor="middle" textLength="26.84" lengthAdjust="spacingAndGlyphs">2025</text>
 <text x="608" y="322" font-size="10" font-weight="400" fill="#656d76" text-anchor="middle" textLength="48.8" lengthAdjust="spacingAndGlyphs">14 repos</text>
 <rect x="728.00" y="100.00" width="96.00" height="190" rx="4" fill="#eaeef2"/>
-<rect x="728.00" y="100.00" width="96.00" height="8.28" fill="#555555"/>
-<rect x="728.00" y="108.28" width="96.00" height="46.11" fill="#3572A5"/>
-<rect x="728.00" y="154.39" width="96.00" height="63.86" fill="#f1e05a"/>
-<rect x="728.00" y="218.25" width="96.00" height="20.85" fill="#e34c26"/>
-<rect x="728.00" y="239.10" width="96.00" height="50.90" fill="#8294a8"/>
+<rect x="728.00" y="100.00" width="96.00" height="7.94" fill="#555555"/>
+<rect x="728.00" y="107.94" width="96.00" height="44.19" fill="#3572A5"/>
+<rect x="728.00" y="152.13" width="96.00" height="61.77" fill="#f1e05a"/>
+<rect x="728.00" y="213.89" width="96.00" height="20.20" fill="#e34c26"/>
+<rect x="728.00" y="234.10" width="96.00" height="18.36" fill="#3178c6"/>
+<rect x="728.00" y="252.46" width="96.00" height="37.54" fill="#8294a8"/>
 <text x="776" y="308" font-size="11" font-weight="600" fill="#424a53" text-anchor="middle" textLength="26.84" lengthAdjust="spacingAndGlyphs">2026</text>
-<text x="776" y="322" font-size="10" font-weight="400" fill="#656d76" text-anchor="middle" textLength="48.8" lengthAdjust="spacingAndGlyphs">23 repos</text>
+<text x="776" y="322" font-size="10" font-weight="400" fill="#656d76" text-anchor="middle" textLength="48.8" lengthAdjust="spacingAndGlyphs">24 repos</text>
 <rect x="20.00" y="336.50" width="9" height="9" rx="2" fill="#555555"/>
 <text x="35" y="344" font-size="10" font-weight="400" fill="#424a53" text-anchor="start" textLength="6.1" lengthAdjust="spacingAndGlyphs">C</text>
 <rect x="57.10" y="336.50" width="9" height="9" rx="2" fill="#DA5B0B"/>
@@ -63,8 +63,8 @@
 <text x="415.7" y="344" font-size="10" font-weight="400" fill="#424a53" text-anchor="start" textLength="18.3" lengthAdjust="spacingAndGlyphs">C++</text>
 <rect x="450.00" y="336.50" width="9" height="9" rx="2" fill="#4F5D95"/>
 <text x="465" y="344" font-size="10" font-weight="400" fill="#424a53" text-anchor="start" textLength="18.3" lengthAdjust="spacingAndGlyphs">PHP</text>
-<rect x="499.30" y="336.50" width="9" height="9" rx="2" fill="#0298c3"/>
-<text x="514.3" y="344" font-size="10" font-weight="400" fill="#424a53" text-anchor="start" textLength="24.4" lengthAdjust="spacingAndGlyphs">Perl</text>
-<rect x="554.70" y="336.50" width="9" height="9" rx="2" fill="#8294a8"/>
-<text x="569.7" y="344" font-size="10" font-weight="400" fill="#424a53" text-anchor="start" textLength="30.5" lengthAdjust="spacingAndGlyphs">Other</text>
+<rect x="499.30" y="336.50" width="9" height="9" rx="2" fill="#3178c6"/>
+<text x="514.3" y="344" font-size="10" font-weight="400" fill="#424a53" text-anchor="start" textLength="61" lengthAdjust="spacingAndGlyphs">TypeScript</text>
+<rect x="591.30" y="336.50" width="9" height="9" rx="2" fill="#8294a8"/>
+<text x="606.3" y="344" font-size="10" font-weight="400" fill="#424a53" text-anchor="start" textLength="30.5" lengthAdjust="spacingAndGlyphs">Other</text>
 </svg>
